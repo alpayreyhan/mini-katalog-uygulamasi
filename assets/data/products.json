@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklik Pro",
+    "category": "Elektronik",
+    "price": 1450.0,
+    "rating": 4.8,
+    "stock": 15,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "headphones",
+    "colorHex": "1E3A8A",
+    "description": "Aktif gurultu engelleme (ANC) ozelligine sahip, 30 saate kadar pil omru sunan ergonomik kablosuz kulaklik."
+  },
+  {
+    "id": 2,
+    "name": "Mekanik Oyuncu Klavyesi",
+    "category": "Elektronik",
+    "price": 2200.0,
+    "rating": 4.7,
+    "stock": 8,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "keyboard",
+    "colorHex": "0F766E",
+    "description": "RGB aydinlatmali, yuksek tepki hizina sahip mavi switch mekanik klavye. Uzun sureli kodlama ve oyun icin idealdir."
+  },
+  {
+    "id": 3,
+    "name": "Akilli Saat Series X",
+    "category": "Elektronik",
+    "price": 3500.0,
+    "rating": 4.9,
+    "stock": 22,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "watch",
+    "colorHex": "4338CA",
+    "description": "Nabiz olcer, uyku takibi, suya dayanikli kasa ve AMOLED ekran ile gunluk aktivite asistaniniz."
+  },
+  {
+    "id": 4,
+    "name": "Oversize Pamuklu Tisort",
+    "category": "Giyim",
+    "price": 450.0,
+    "rating": 4.5,
+    "stock": 40,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "checkroom",
+    "colorHex": "B45309",
+    "description": "%100 organik pamuklu nefes alan kumas yapisiyla gunluk kullanimda maksimum konfor saglar."
+  },
+  {
+    "id": 5,
+    "name": "Kosu ve Spor Ayakkabi",
+    "category": "Giyim",
+    "price": 1950.0,
+    "rating": 4.6,
+    "stock": 18,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "directions_run",
+    "colorHex": "BE123C",
+    "description": "Hafif taban teknolojisi ve darbe emici yapisiyla hem gunluk yuruyus hem de spor antrenmanlari icin uygundur."
+  },
+  {
+    "id": 6,
+    "name": "Temiz Kod (Clean Code)",
+    "category": "Kitap",
+    "price": 410.0,
+    "rating": 4.9,
+    "stock": 14,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "menu_book",
+    "colorHex": "15803D",
+    "description": "Yazilim gelistirme sureclerinde okunabilir, surdurulebilir ve kaliteli kod yazma prensiplerini anlatan basucu kitabi."
+  },
+  {
+    "id": 7,
+    "name": "Filtre Kahve Makinesi",
+    "category": "Ev ve Yasam",
+    "price": 1850.0,
+    "rating": 4.7,
+    "stock": 11,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "coffee",
+    "colorHex": "7C2D12",
+    "description": "Zamanlayici ozelligi, damlama onleyici sistemi ve sicak tutma plakasiyla her sabah taze kahve keyfi."
+  },
+  {
+    "id": 8,
+    "name": "Minimalist Masa Lambasi",
+    "category": "Ev ve Yasam",
+    "price": 680.0,
+    "rating": 4.4,
+    "stock": 27,
+    "image": "https://wantapi.com/assets/banner.png",
+    "icon": "lightbulb",
+    "colorHex": "6D28D9",
+    "description": "Goz yormayan 3 kademeli LED isik modu ve ayarlanabilir govdesiyle calisma masalari icin modern aydinlatma."
+  }
+]
